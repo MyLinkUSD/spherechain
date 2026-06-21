@@ -1,0 +1,1 @@
+export { SingularityPage } from "./SingularityPage";
