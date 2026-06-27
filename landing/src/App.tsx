@@ -2,7 +2,7 @@ import { Navigate, Route, Routes } from "react-router-dom";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { Toaster } from "./components/ui/sonner";
 import { ThemeProvider } from "./contexts/ThemeContext";
-import { LandingPage } from "./pages";
+import { LandingPage, WhitepaperPage } from "./pages";
 
 function App() {
   return (
@@ -11,6 +11,7 @@ function App() {
         <Toaster />
         <Routes>
           <Route path="/" element={<LandingPage />} />
+          <Route path="/whitepaper" element={<WhitepaperPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </ThemeProvider>
